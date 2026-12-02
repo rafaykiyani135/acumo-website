@@ -13,6 +13,7 @@ interface Project {
   outcome: string;
   tech: string[];
   screenshots?: string[];
+  taglines?: Record<string, string>;
 }
 
 export default function CaseStudiesSection() {

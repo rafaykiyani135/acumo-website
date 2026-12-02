@@ -8,6 +8,7 @@ interface Project {
   title: string;
   industry: string;
   image: string;
+  imageClassName?: string;
   desc: string;
   outcome: string;
   tech: string[];
@@ -48,6 +49,7 @@ const projectsData: Record<string, Project> = {
     title: "Murad Sweets",
     industry: "E-COMMERCE & AUTOMATION",
     image: "/portfolio/murad-sweets/homepage_hero.webp",
+    imageClassName: "scale-[1.06]",
     desc: "Full-stack e-commerce platform with custom delivery and pickup features for a Houston-based Bangladeshi sweets business. Engineered with FastAPI Python backend and Next.js frontend, featuring custom box builder, cart management, and real-time admin order fulfillment.",
     outcome: "Automated pickup/delivery scheduling & unified store operations.",
     tech: ["Next.js", "FastAPI", "Python", "TypeScript", "Tailwind CSS", "PostgreSQL"],
@@ -119,9 +121,9 @@ export default function CaseLog({ onOpenProject }: CaseLogProps) {
         <div className="absolute inset-0 bg-grid"></div>
       </div>
 
-      <div className="relative z-10 mx-auto w-full min-w-0 max-w-[1500px] px-4 sm:px-6">
+      <div className="relative z-10 mx-auto w-full min-w-0 max-w-[1280px] px-4 sm:px-6">
 
-        <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-20 gap-8 min-w-0">
+        <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-14 sm:mb-16 gap-8 min-w-0">
           <div className="min-w-0 w-full">
             <h2 className="text-text-primary font-display text-[clamp(2.5rem,12vw,8rem)] leading-[0.95] select-none break-words font-normal tracking-[-0.02em]">
               Case <br className="hidden sm:block" />
@@ -132,56 +134,50 @@ export default function CaseLog({ onOpenProject }: CaseLogProps) {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {Object.values(projectsData).map((project) => (
-            <div 
+            <button
               key={project.id}
-              className="group relative flex flex-col bg-surface/35 backdrop-blur-sm border border-white/5 rounded-2xl cursor-pointer overflow-hidden shadow-2xl transition-all duration-[0.8s] ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-2 hover:border-[#2563FF]/60 hover:shadow-[0_20px_40px_rgba(30,58,138,0.1)]"
+              type="button"
               onClick={() => onOpenProject(project)}
+              aria-label={`View ${project.title} case study`}
+              className="group relative h-[290px] sm:h-[310px] w-full cursor-pointer text-left rounded-2xl [perspective:1200px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563FF] focus-visible:ring-offset-4 focus-visible:ring-offset-bg"
             >
-              <div className="w-full h-[280px] overflow-hidden relative bg-surface">
-                <Image 
-                  src={project.image}
-                  alt={`${project.title} — ${project.industry.replace('_', ' ')} Case Study`}
-                  fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 480px"
-                  className="object-cover transform transition-transform duration-[1.5s] ease-out group-hover:scale-105 opacity-70 group-hover:opacity-90"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-bg via-transparent to-transparent opacity-90"></div>
-              </div>
-
-              <div className="p-8 flex flex-col flex-1">
-                <div className="flex justify-between items-start mb-6">
-                  <span className="font-mono text-[9px] tracking-widest text-[#2563FF] uppercase font-bold">{project.industry.replace('_', ' ')}</span>
-                  <span className="font-mono text-[10px] tracking-[0.2em] text-muted font-bold">{project.id.padStart(2, '0')}/</span>
+              <div className="relative h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)] group-focus-visible:[transform:rotateY(180deg)] motion-reduce:transition-none">
+                {/* Front side: Image + Title */}
+                <div className="absolute inset-0 flex h-full w-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-black shadow-xl [backface-visibility:hidden] [-webkit-backface-visibility:hidden]">
+                  <div className="relative min-h-0 flex-1 w-full overflow-hidden bg-black">
+                    <Image
+                      src={project.image}
+                      alt={`${project.title} — ${project.industry.replace('_', ' ')} Case Study`}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+                      className={`object-cover ${project.imageClassName ?? ""}`}
+                    />
+                  </div>
+                  <div className="shrink-0 border-t border-white/10 bg-black px-5 py-4">
+                    <h3 className="truncate font-sans text-lg sm:text-xl font-semibold tracking-tight text-text-primary">
+                      {project.title}
+                    </h3>
+                  </div>
                 </div>
 
-                <h3 className="text-[1.75rem] font-sans font-semibold tracking-tight text-text-primary mb-4 group-hover:text-[#2563FF] transition-colors duration-300">
-                  {project.title}
-                </h3>
-
-                <p className="text-[14px] lg:text-[15px] leading-[1.6] text-muted mb-4 font-medium font-sans max-w-[95%]">
-                  {project.desc}
-                </p>
-
-                <p className="text-[12px] font-mono text-[#60A5FA] uppercase tracking-wider font-bold mb-6">
-                  Outcome: {project.outcome}
-                </p>
-
-                <div className="mt-auto pt-6 border-t border-white/5">
-                  <div className="flex flex-wrap gap-2">
-                    {project.tech.map((t) => (
-                      <span 
-                        key={t} 
-                        className="px-3.5 py-1.5 bg-surface text-muted group-hover:bg-[#2563FF]/20 group-hover:text-text-primary transition-all duration-500 font-mono text-[9px] tracking-wider rounded-full uppercase border border-stroke group-hover:border-[#2563FF]/30 font-bold"
-                      >
-                        {t}
-                      </span>
-                    ))}
+                {/* Back side: Title + Brief Description */}
+                <div className="absolute inset-0 flex h-full w-full flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-black p-6 sm:p-7 shadow-xl [backface-visibility:hidden] [-webkit-backface-visibility:hidden] [transform:rotateY(180deg)]">
+                  <div>
+                    <h3 className="font-sans text-xl sm:text-2xl font-semibold tracking-tight text-text-primary mb-3">
+                      {project.title}
+                    </h3>
+                    <p className="font-sans text-[14px] leading-[1.65] text-muted line-clamp-5">
+                      {project.desc}
+                    </p>
+                  </div>
+                  <div className="pt-4 border-t border-white/10 font-mono text-[10px] uppercase tracking-[0.2em] text-text-primary/70 font-bold">
+                    View case study ↗
                   </div>
                 </div>
               </div>
-            </div>
+            </button>
           ))}
         </div>
 
