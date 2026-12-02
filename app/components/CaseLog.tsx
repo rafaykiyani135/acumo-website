@@ -83,6 +83,27 @@ const projectsData: Record<string, Project> = {
       "/portfolio/halo-voiceAI/halo-analytics.webp": "Analytics — know exactly what each call costs and converts.",
       "/portfolio/halo-voiceAI/halo-integrations.webp": "Integrations — plugs into your calendar, phones, and CRM."
     }
+  "6": {
+    id: "6",
+    title: "Rapiwork KL",
+    industry: "HOME_SERVICES",
+    image: "/portfolio/rapiwork/hero.webp",
+    desc: "Complete website redesign for a Kuala Lumpur home improvement contractor covering aircond, electrical, plumbing, plaster ceiling and painting. Services, real project work, itemised quotations and WhatsApp-first booking in one site.",
+    outcome: "37x more visitors in the first month.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+    screenshots: [
+      "/portfolio/rapiwork/hero.webp",
+      "/portfolio/rapiwork/services.webp",
+      "/portfolio/rapiwork/projects.webp",
+      "/portfolio/rapiwork/contact.webp"
+    ],
+    taglines: {
+      "/portfolio/rapiwork/hero.webp": "Homepage hero — five trades, one local team.",
+      "/portfolio/rapiwork/services.webp": "Services — every trade with scope and materials upfront.",
+      "/portfolio/rapiwork/projects.webp": "Completed projects across Kuala Lumpur.",
+      "/portfolio/rapiwork/contact.webp": "WhatsApp-first contact — pick a service, send photos, get a quote."
+    }
+  }
   }
 };
 
