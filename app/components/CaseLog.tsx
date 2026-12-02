@@ -83,6 +83,7 @@ const projectsData: Record<string, Project> = {
       "/portfolio/halo-voiceAI/halo-analytics.webp": "Analytics — know exactly what each call costs and converts.",
       "/portfolio/halo-voiceAI/halo-integrations.webp": "Integrations — plugs into your calendar, phones, and CRM."
     }
+  },
   "6": {
     id: "6",
     title: "Rapiwork KL",
