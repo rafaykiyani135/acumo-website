@@ -104,7 +104,6 @@ const projectsData: Record<string, Project> = {
       "/portfolio/rapiwork/contact.webp": "WhatsApp-first contact — pick a service, send photos, get a quote."
     }
   }
-  }
 };
 
 interface CaseLogProps {
