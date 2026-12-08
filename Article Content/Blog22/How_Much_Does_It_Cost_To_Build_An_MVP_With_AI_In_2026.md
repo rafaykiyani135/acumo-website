@@ -31,7 +31,7 @@ Rates explain part of the spread, since Clutch, the review platform most buyers 
 
 November 2026 was a three-way price war, and it happened in eight days. Google shipped three Gemini 4 models, Carbon on 10 November, Hydrogen on 12 November, and Neon on 18 November, while OpenAI shipped GPT-6.2 Astra and Sol on 17 November and Anthropic shipped Claude Fable 5.2 on 9 November.
 
-The prices tell the story. Gemini 4 Hydrogen costs $1.50 per million input tokens and $7.50 per million output tokens, and it is the only Gemini 4 model with a free API tier. Gemini 4 Neon costs $3 and $15, and it ranked first on legal and tax benchmarks. Gemini 4 Carbon launched at $2 and $10 on an introductory rate that ends on 30 November, then doubles to $4 and $20 on 1 December. OpenAI's GPT-6.2 Astra costs $8 per million input tokens and leads on legal and finance benchmarks. Anthropic's Claude Fable 5.2 costs $8 and $40, with a 1 million token context window, and it topped the Artificial Analysis Intelligence Index at 65.
+The prices tell the story. Gemini 4 Hydrogen costs $1.50 per million input tokens and $7.50 per million output tokens, and it is the only Gemini 4 model with a free API tier. Gemini 4 Neon costs $3 and $15, and it ranked first on legal and tax benchmarks. Gemini 4 Carbon launched at $2 and $10 on an introductory rate that ended on 30 November; from 1 December it costs $4 and $20. OpenAI's GPT-6.2 Astra costs $8 per million input tokens and leads on legal and finance benchmarks. Anthropic's Claude Fable 5.2 costs $8 and $40, with a 1 million token context window, and it topped the Artificial Analysis Intelligence Index at 65.
 
 Cheaper models kept coming from below, with Meta's Muse Ember at $0.10 and $0.50 per million tokens with a 1 million context window, aimed at high-volume agent subtasks. Alibaba's Qwen4-Max runs about 60 percent lower cost per task, and Tencent's Hy4 Flash costs $0.07 per million input tokens. The $8 frontier rate that defined 2025 is now the expensive end of the market, not the standard one.
 
@@ -41,7 +41,7 @@ Take a real example. A small SaaS product reads customer emails, drafts replies,
 
 Those numbers are the point. Even at the expensive end, the model costs less than a single hour of a US agency developer. A $50,000 MVP running on Hydrogen pays about $360 a year in model costs, which is less than 1 percent of the build. Model pricing matters when you scale to millions of users, and it barely matters when you are validating a product.
 
-Two traps hide in the price list. The first is Carbon's introductory rate, which ends tomorrow, 30 November. Anyone who priced an MVP on $2 and $10 and launches in December pays $4 and $20 instead, double what they budgeted. Price on December rates, not November ones. The second is output tokens, which cost five times input tokens on every Gemini 4 model, and five times on Claude Fable too. A chatty agent that writes long replies costs far more than a terse one, so the prompt design is a cost decision.
+Two traps hide in the price list. The first is Carbon's introductory rate, which ended on 30 November. Anyone who priced an MVP on $2 and $10 and launches in December pays $4 and $20 instead, double what they budgeted. Price on December rates, not November ones. The second is output tokens, which cost five times input tokens on every Gemini 4 model, and five times on Claude Fable too. A chatty agent that writes long replies costs far more than a terse one, so the prompt design is a cost decision.
 
 ## What actually drives the price of an MVP?
 
@@ -111,6 +111,6 @@ Maintenance is the biggest hidden cost, along with the rebuild nobody budgeted f
 - Reverbico, "How Much Does MVP Development Cost In 2026?", [reverbico.com](https://reverbico.com/blog/mvp-development-cost/)
 - Frank Chu, "Gemini 4 Neon is 62.5% cheaper than Astra", [dev.to](https://dev.to/frankchu/315-gemini-4-neon-is-625-cheaper-than-astra-4a16)
 
-All model prices were checked against the sources above on 29 November 2026. Gemini 4 Carbon's $2 and $10 introductory rate ends on 30 November 2026, and its price from 1 December is $4 and $20.
+All model prices were checked against the sources above on 29 November 2026 and re-checked on 1 December 2026. Gemini 4 Carbon's $2 and $10 introductory rate ended on 30 November 2026, and its price from 1 December is $4 and $20.
 
 If you have an idea and a budget in mind, the next step is a scoped quote, not a bigger spreadsheet. Acumo AI builds [custom AI MVPs](https://www.acumoai.com/services/mvp-development) with code you own, in your own repository, on hosting you control, and our MVP page quotes a 2 to 8 week launch. [Book a free 30-minute scoping call](https://calendly.com/teamacumo/30min) and we will tell you what your MVP should cost, what it should leave out, and which model it should run on.
