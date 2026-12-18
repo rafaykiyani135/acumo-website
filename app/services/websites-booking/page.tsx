@@ -4,22 +4,22 @@ import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 
 export const metadata: Metadata = {
-  title: "Booking Website for Service Businesses",
+  title: "Booking Websites Built for Higher AI Booking Conversion",
   description:
-    "Custom booking website for service businesses, with online booking, payments and client portals. Fast, mobile-first, live in 2–4 weeks. Book a free call.",
+    "Custom Next.js booking websites with online scheduling, deposits, WhatsApp quote flows & client portals — engineered for speed and higher booking conversion (37x traffic lift). Live in 2–4 weeks.",
   alternates: { canonical: "/services/websites-booking" },
   openGraph: {
-    title: "Booking Website for Service Businesses | Acumo AI",
+    title: "Booking Websites Built for Higher AI Booking Conversion | Acumo AI",
     description:
-      "Custom booking website for service businesses, with online booking, payments and client portals. Fast, mobile-first, live in 2–4 weeks. Book a free call.",
+      "Custom Next.js booking websites with online scheduling, deposits, WhatsApp quote flows & client portals — engineered for speed and higher booking conversion (37x traffic lift). Live in 2–4 weeks.",
     type: "website",
     url: "https://www.acumoai.com/services/websites-booking",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Booking Website for Service Businesses | Acumo AI",
+    title: "Booking Websites Built for Higher AI Booking Conversion | Acumo AI",
     description:
-      "Custom booking website for service businesses, with online booking, payments and client portals. Fast, mobile-first, live in 2–4 weeks. Book a free call.",
+      "Custom Next.js booking websites with online scheduling, deposits, WhatsApp quote flows & client portals — engineered for speed and higher booking conversion (37x traffic lift). Live in 2–4 weeks.",
   },
 };
 
@@ -97,6 +97,14 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Acumo AI provides a clear handoff with full documentation and offers optional maintenance packages. The site ships under your ownership, built to be updated by your own team or by Acumo AI.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "How do custom websites improve AI booking conversion rates?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Static 'Request a Quote' forms leak high-intent leads because visitors wait hours for a reply. Acumo AI pairs sub-second Next.js pages with instant scheduling, upfront pricing or deposit collection, WhatsApp-first quoting, and optional AI chat or voice follow-up so prospects convert while intent is highest.",
       },
     },
     {

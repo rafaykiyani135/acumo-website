@@ -10,6 +10,17 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source:
+          "/articles/your-business-has-the-information-why-are-your-employees-still-entering-it",
+        destination:
+          "/articles/how-ai-turns-documents-emails-and-customer-requests-into-business-actions",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

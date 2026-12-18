@@ -4,22 +4,22 @@ import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 
 export const metadata: Metadata = {
-  title: "AI MVP Development: Launch in 2–8 Weeks",
+  title: "AI MVP Development Company: Launch in 2–8 Weeks",
   description:
-    "Production-ready full-stack MVP with AI built in, scalable backend, auth and payments. From idea to launch in 2–8 weeks. Book a free scoping call.",
+    "Custom AI MVP development company for startups & SMBs. Production Next.js, FastAPI & PostgreSQL apps with auth, billing, AI workflows & 100% code ownership in 2–8 weeks. Free System Blueprint.",
   alternates: { canonical: "/services/mvp-development" },
   openGraph: {
-    title: "AI MVP Development: Launch in 2–8 Weeks | Acumo AI",
+    title: "AI MVP Development Company: Launch in 2–8 Weeks | Acumo AI",
     description:
-      "Production-ready full-stack MVP with AI built in, scalable backend, auth and payments. From idea to launch in 2–8 weeks. Book a free scoping call.",
+      "Custom AI MVP development company for startups & SMBs. Production Next.js, FastAPI & PostgreSQL apps with auth, billing, AI workflows & 100% code ownership in 2–8 weeks. Free System Blueprint.",
     type: "website",
     url: "https://www.acumoai.com/services/mvp-development",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI MVP Development: Launch in 2–8 Weeks | Acumo AI",
+    title: "AI MVP Development Company: Launch in 2–8 Weeks | Acumo AI",
     description:
-      "Production-ready full-stack MVP with AI built in, scalable backend, auth and payments. From idea to launch in 2–8 weeks. Book a free scoping call.",
+      "Custom AI MVP development company for startups & SMBs. Production Next.js, FastAPI & PostgreSQL apps with auth, billing, AI workflows & 100% code ownership in 2–8 weeks. Free System Blueprint.",
   },
 };
 
@@ -105,6 +105,14 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Yes. Acumo AI helps clients identify the smallest set of features that proves the core value — so the first launch happens quickly, and subsequent iterations are guided by real user feedback rather than assumptions.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "How much does an AI MVP development company typically charge in 2026?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "A professionally built AI MVP in 2026 generally ranges from $10,000 to $150,000 depending on scope, integrations, and security needs — with most startup MVPs landing between $15,000 and $65,000. LLM API tokens are now the smallest budget item; architecture, integrations, auth, billing, and testing drive the real build cost.",
       },
     },
     {

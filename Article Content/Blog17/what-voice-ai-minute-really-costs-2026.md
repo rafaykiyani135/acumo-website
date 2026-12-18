@@ -1,6 +1,6 @@
 ---
-title: "What a Voice AI Minute Really Costs in 2026"
-description: "Vendors quote $0.05 a minute. The real voice AI bill is $0.08 to $0.25 once you add STT, LLM, voice, telephony and concurrency. Here's the math."
+title: "AI Voice Agent Cost: $0.08–$0.25/Min Real Breakdown (2026)"
+description: "Vapi quotes $0.05/min, Retell $0.07–$0.31, Bland $0.12–$0.14. See the real all-in AI voice agent cost per minute once STT, LLM, voice & telephony stack up."
 date: "Nov 3, 2026"
 slug: "what-voice-ai-minute-really-costs-2026"
 keywords:

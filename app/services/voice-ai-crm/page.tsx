@@ -4,22 +4,22 @@ import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 
 export const metadata: Metadata = {
-  title: "AI Voice Agent That Answers Every Call",
+  title: "AI Voice Agents With CRM Integration (HubSpot, GHL, Salesforce)",
   description:
-    "AI voice agent that answers every call, qualifies leads and books into HubSpot, GoHighLevel or Salesforce. Live in 2–4 weeks. Book a free scoping call.",
+    "Custom AI voice agents with CRM integrations that answer every call, qualify leads & book straight into HubSpot, GoHighLevel or Salesforce — 94% autonomous handling. Live in 2–4 weeks.",
   alternates: { canonical: "/services/voice-ai-crm" },
   openGraph: {
-    title: "AI Voice Agent That Answers Every Call | Acumo AI",
+    title: "AI Voice Agents With CRM Integration | Acumo AI",
     description:
-      "AI voice agent that answers every call, qualifies leads and books into HubSpot, GoHighLevel or Salesforce. Live in 2–4 weeks. Book a free scoping call.",
+      "Custom AI voice agents with CRM integrations that answer every call, qualify leads & book straight into HubSpot, GoHighLevel or Salesforce — 94% autonomous handling. Live in 2–4 weeks.",
     type: "website",
     url: "https://www.acumoai.com/services/voice-ai-crm",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Voice Agent That Answers Every Call | Acumo AI",
+    title: "AI Voice Agents With CRM Integration | Acumo AI",
     description:
-      "AI voice agent that answers every call, qualifies leads and books into HubSpot, GoHighLevel or Salesforce. Live in 2–4 weeks. Book a free scoping call.",
+      "Custom AI voice agents with CRM integrations that answer every call, qualify leads & book straight into HubSpot, GoHighLevel or Salesforce — 94% autonomous handling. Live in 2–4 weeks.",
   },
 };
 
@@ -97,6 +97,14 @@ const faqSchema = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Calls can be configured to escalate to a live team member or take a message, based on your preferred fallback rules.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "What do AI voice agents with CRM integrations actually sync?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "After every inbound or outbound call, the agent writes structured lead data directly into HubSpot, GoHighLevel, or Salesforce — contact details, qualification score, call summary, full transcript, audio recording link, booked calendar slot, and next follow-up task — with SMS email verification so contact records stay clean.",
       },
     },
     {

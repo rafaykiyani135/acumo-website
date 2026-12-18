@@ -4,22 +4,22 @@ import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 
 export const metadata: Metadata = {
-  title: "AI Document Processing for Service Operations",
+  title: "AI Document Processing: Invoices, POs & Quotes to ERP/CRM",
   description:
-    "Extract data from quotes, orders and invoices in emails and PDFs and push it into your systems. Custom AI document processing for service ops teams.",
+    "Stop re-keying PDFs and emails by hand. Custom AI document processing extracts invoices, purchase orders & quotes straight into your ERP, CRM or accounting stack — live in 2–4 weeks.",
   alternates: { canonical: "/services/ai-document-processing" },
   openGraph: {
-    title: "AI Document Processing for Service Operations | Acumo AI",
+    title: "AI Document Processing: Invoices, POs & Quotes to ERP/CRM | Acumo AI",
     description:
-      "Extract data from quotes, orders and invoices in emails and PDFs and push it into your systems. Custom AI document processing for service ops teams.",
+      "Stop re-keying PDFs and emails by hand. Custom AI document processing extracts invoices, purchase orders & quotes straight into your ERP, CRM or accounting stack — live in 2–4 weeks.",
     type: "website",
     url: "https://www.acumoai.com/services/ai-document-processing",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Document Processing for Service Operations | Acumo AI",
+    title: "AI Document Processing: Invoices, POs & Quotes to ERP/CRM | Acumo AI",
     description:
-      "Extract data from quotes, orders and invoices in emails and PDFs and push it into your systems. Custom AI document processing for service ops teams.",
+      "Stop re-keying PDFs and emails by hand. Custom AI document processing extracts invoices, purchase orders & quotes straight into your ERP, CRM or accounting stack — live in 2–4 weeks.",
   },
 };
 

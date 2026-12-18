@@ -6,7 +6,7 @@ import Footer from "../../components/Footer";
 export const metadata: Metadata = {
   title: "Codebase Cleanup & Hardening for AI-Built & Vibe-Coded Apps",
   description:
-    "We audit, refactor, and harden AI-generated apps built in Cursor, Lovable, Bolt.new, or v0 into secure, scalable production software in 1-2 weeks.",
+    "AI code cleanup services that audit, refactor & harden Cursor, Lovable, Bolt.new, or v0 apps into secure, scalable production software in 1–2 weeks — skip the $40k rewrite.",
   alternates: { canonical: "/services/codebase-cleanup" },
   openGraph: {
     title: "Codebase Cleanup & Hardening for AI-Built & Vibe-Coded Apps | Acumo AI",
