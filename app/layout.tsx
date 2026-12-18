@@ -30,19 +30,20 @@ const spaceMono = Space_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.acumoai.com"),
   title: {
-    default: "Acumo AI | AI Voice Agents & Automation for Small Businesses",
+    default: "Acumo AI | Custom AI Operating Systems for SMBs & Startups",
     template: "%s | Acumo AI",
   },
   description:
-    "Acumo AI builds custom AI voice agents, chatbots and booking websites for small businesses. Never miss a call or lead. Live in 2–4 weeks.",
+    "Acumo AI builds custom AI operating systems you own — voice AI agents, booking websites, document pipelines, automation, MVPs & codebase hardening. First module live in 2–4 weeks.",
   keywords: [
+    "custom AI operating system",
+    "AI operating system for small business",
     "AI voice agent development",
-    "AI chatbot development agency",
-    "voice AI for small business",
     "AI automation services",
-    "AI-native web development",
-    "answer engine optimization agency",
-    "AI appointment booking agent",
+    "AI document processing",
+    "AI MVP development agency",
+    "vibe code cleanup and hardening",
+    "answer engine optimization",
   ],
   alternates: {
     canonical: "./",
@@ -51,15 +52,15 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "Acumo AI",
     url: "https://www.acumoai.com",
-    title: "Acumo AI | AI Voice Agents & Automation for Small Businesses",
+    title: "Acumo AI | Custom AI Operating Systems for SMBs & Startups",
     description:
-      "Acumo AI builds custom AI voice agents, chatbots and booking websites for small businesses. Never miss a call or lead. Live in 2–4 weeks.",
+      "Stop juggling 10 disconnected tools. Acumo AI builds modular, code-owned AI operating systems — voice agents, booking sites, document intake, workflows & custom MVPs.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Acumo AI | AI Voice Agents & Automation for Small Businesses",
+    title: "Acumo AI | Custom AI Operating Systems for SMBs & Startups",
     description:
-      "Acumo AI builds custom AI voice agents, chatbots and booking websites for small businesses. Never miss a call or lead. Live in 2–4 weeks.",
+      "Stop juggling 10 disconnected tools. Acumo AI builds modular, code-owned AI operating systems — voice agents, booking sites, document intake, workflows & custom MVPs.",
   },
   icons: {
     icon: "/acumo-favicon.png",
@@ -85,7 +86,17 @@ export default function RootLayout({
       height: 100,
     },
     description:
-      "Acumo AI is a technical engineering agency that builds AI-native web products for small and medium businesses — including custom chatbots, voice AI agents, full-stack SaaS platforms, and Answer Engine Optimization (AEO).",
+      "Acumo AI engineers custom, code-owned AI operating systems for service-based SMBs and founders/startups — uniting voice AI agents, booking websites, document processing, workflow automation, full-stack MVPs, vibe-coded app hardening, and Answer Engine Optimization (AEO).",
+    knowsAbout: [
+      "Custom AI Operating Systems",
+      "AI Voice Agents and CRM Integration",
+      "AI Workflow Automation",
+      "AI Document Processing",
+      "Full-Stack MVP Development",
+      "AI-Generated Codebase Cleanup and Hardening",
+      "Booking Websites and Client Portals",
+      "Answer Engine Optimization (AEO)",
+    ],
     email: "hello@acumoai.com",
     sameAs: [
       "https://www.instagram.com/acumo.ai/",

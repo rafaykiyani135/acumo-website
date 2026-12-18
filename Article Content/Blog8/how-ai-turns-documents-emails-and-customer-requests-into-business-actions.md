@@ -1,5 +1,5 @@
 ---
-title: "AI Document Processing for Service Businesses"
+title: "How AI Turns Emails, PDFs & Quotes Into Automated Actions"
 description: "AI document processing extracts data from quotes, invoices, emails and PDFs and pushes it into your CRM, ERP or accounting system. No manual re-keying."
 date: "Aug 17, 2026"
 slug: "how-ai-turns-documents-emails-and-customer-requests-into-business-actions"

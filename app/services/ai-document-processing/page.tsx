@@ -57,7 +57,7 @@ const serviceSchema = {
     name: "Acumo AI",
     url: "https://www.acumoai.com",
   },
-  areaServed: "US",
+  areaServed: { "@type": "Place", name: "Worldwide" },
   url: "https://www.acumoai.com/services/ai-document-processing",
   description:
     "Acumo AI builds custom AI document processing pipelines that extract structured data from invoices, purchase orders, quotes and emails, validate it, and write it into a business's existing ERP, CRM and accounting systems.",
@@ -181,7 +181,7 @@ export default function AiDocumentProcessingPage() {
 
         <div className="relative z-10 mx-auto w-full min-w-0 max-w-[1100px]">
           <p className="mb-8 font-mono text-[10px] uppercase tracking-[0.25em] text-muted">
-            Acumo AI — AI Document Processing
+            Acumo AI — Intake &amp; Memory Layer · AI Document Processing
           </p>
 
           <h1 className="font-display text-[clamp(2.2rem,7vw,5.5rem)] leading-[0.95] text-text-primary font-normal tracking-[-0.02em]">
@@ -203,13 +203,11 @@ export default function AiDocumentProcessingPage() {
 
           <p className="mt-6 max-w-3xl rounded-2xl border border-white/10 bg-surface/40 p-6 font-sans text-base leading-[1.7] text-muted sm:text-[17px]">
             <span className="font-bold uppercase tracking-wider text-[#2563FF]">
-              What Acumo AI does:
+              Where this fits in your AI OS:
             </span>{" "}
-            Acumo AI builds custom AI document processing pipelines that read
-            invoices, purchase orders, quotes and emails, extract structured data,
-            validate it against your rules, and write it into the ERP, CRM and
-            accounting systems your business already runs on — with human review for
-            edge cases.
+            This is the intake and memory layer that turns messy PDFs, quotes, purchase
+            orders, and emails into validated, structured records pushed straight into
+            your ERP, CRM, and accounting stack — with human review only for exceptions.
           </p>
 
           <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -328,23 +326,23 @@ export default function AiDocumentProcessingPage() {
             <div className="rounded-2xl border border-white/10 bg-surface/40 p-7 sm:p-10">
               <p className="font-sans text-base leading-[1.7] text-text-primary/85 sm:text-lg">
                 <span className="font-bold text-[#2563FF]">
-                  Operations teams drowning in intake.
+                  High-volume intake queues.
                 </span>{" "}
-                Quotes, orders and invoices arriving by email, each one keyed into a
-                system by hand. Directional outcome: documents are captured,
-                extracted and routed automatically, so the team reviews exceptions
-                instead of retyping every field.
+                Instead of reading and re-keying every emailed quote, PO, and invoice by
+                hand, documents are captured automatically, checked against your validation
+                rules, and routed straight to your system of record — staff only touch
+                flagged exceptions.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-surface/40 p-7 sm:p-10">
               <p className="font-sans text-base leading-[1.7] text-text-primary/85 sm:text-lg">
                 <span className="font-bold text-[#2563FF]">
-                  Multi-system back offices.
+                  Multi-system back offices &amp; grounded retrieval.
                 </span>{" "}
-                The same purchase order entered into an ERP, a CRM and a spreadsheet.
-                Directional outcome: one extraction feeds every destination through
-                APIs, keeping records consistent without duplicate entry or
-                reconciliation hunts.
+                Built on the same structured-extraction and vector-indexing architecture
+                behind <strong className="text-text-primary">Policy Viz</strong> (40% faster
+                L1 support resolution) — extract once, verify with an audit trail, and keep
+                ERP, CRM, and accounting records in sync.
               </p>
             </div>
           </div>

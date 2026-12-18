@@ -158,7 +158,8 @@ export default function Footer() {
               </Link>
 
               <p className="mt-6 max-w-sm font-sans text-[15px] font-medium leading-[1.6] text-muted">
-                Engineering infrastructure for the ambitious. We build systems that endure.
+                Custom, code-owned AI operating systems for service-based SMBs and startups —
+                voice agents, booking engines, document pipelines, and hardened MVPs built on your stack.
               </p>
 
               <a
@@ -177,7 +178,7 @@ export default function Footer() {
                 >
                   <span className="accent-gradient absolute inset-[-2px] rounded-full opacity-40 transition-opacity duration-300 group-hover:opacity-100" />
                   <span className="relative z-10 flex items-center gap-2 rounded-full bg-gradient-to-b from-[#3B74FF] to-brand-vibrant px-5 py-2.5 text-[11px] font-bold uppercase tracking-wider text-white shadow-[0_0_30px_rgba(37,99,255,0.45)]">
-                    Book a free scoping call
+                    Book a System Blueprint
                     <ArrowUpRight
                       className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
                       aria-hidden="true"

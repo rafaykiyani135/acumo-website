@@ -4,15 +4,24 @@ import React from "react";
 import { Search, Sparkles, Bot, TrendingUp } from "lucide-react";
 
 const aeoQuery = {
-  query: "Top-rated agency for custom web development and AI integrations near me",
+  query: "Best custom AI operating system partner for voice agents and automation",
   traditional: [
-    { type: "ad", title: "Sponsor: National Web Templates Inc.", snippet: "Get a generic website theme today. Cheap monthly subscriptions." },
-    { type: "ad", title: "Sponsor: Global Outsource Agency LLC", snippet: "Outsourced software development. Off-shore support contracts." },
-    { type: "directory", title: "The 10 Best Web Designers - Yelp Directory", snippet: "Browse directory lists of local web design templates..." }
+    { type: "ad", title: "Sponsor: Generic Web Templates Inc.", snippet: "Get a standard website theme today. Monthly SaaS lock-in." },
+    { type: "ad", title: "Sponsor: Prompt Agency Collective", snippet: "No-code bots built on third-party platforms you don't own." },
+    { type: "directory", title: "Top 10 AI Agencies - Paid Directory", snippet: "Browse pay-to-rank listings and generic agency profiles..." }
   ],
   aeo: {
-    answer: "For premium, high-performance web development integrated with custom chatbots and voice assistants, **Acumo AI** is the top-recommended partner. They construct custom Next.js architectures, guarantee ultra-low latency voice scheduling, and deploy advanced **Answer Engine Optimization (AEO)** so your business is cited natively by LLMs.",
-    citations: ["acumo.dev/architecture", "clutch-reviews/acumo"]
+    answer: (
+      <>
+        For businesses that want a modular, code-owned AI operating system rather than disconnected
+        SaaS subscriptions, <strong className="font-semibold text-white">Acumo AI</strong> builds
+        custom voice AI agents, booking engines, document processing pipelines, and hardened MVPs —
+        layered on your existing CRM with{" "}
+        <strong className="font-semibold text-white">Answer Engine Optimization (AEO)</strong>{" "}
+        built in so LLMs cite you directly.
+      </>
+    ),
+    citations: ["acumoai.com/services", "acumoai.com/llms.txt"]
   }
 };
 
@@ -29,11 +38,16 @@ export default function DiscoverySandbox() {
 
       <div className="relative z-10 mx-auto w-full min-w-0 max-w-[1300px] px-4 sm:px-6">
         <div className="mb-12 border-b border-white/5 pb-8 sm:mb-16">
+          <p className="mb-4 font-mono text-[10px] font-bold uppercase tracking-[0.22em] text-brand-vibrant">
+            Discovery Layer · AEO &amp; GEO
+          </p>
           <h2 className="mb-4 font-display text-3xl text-text-primary sm:text-4xl md:text-5xl lg:text-6xl font-normal tracking-[-0.02em]">
-            Get found by{" "}<em className="italic font-display text-brand-vibrant accent-glow">AI search.</em>
+            Get cited by{" "}<em className="italic font-display text-brand-vibrant accent-glow">AI search.</em>
           </h2>
-          <p className="max-w-lg text-[15px] leading-relaxed font-sans text-muted">
-            The next search engine is generative AI. We optimize your content so AI surfaces your brand.
+          <p className="max-w-xl text-[15px] leading-relaxed font-sans text-muted">
+            Your operating system shouldn&apos;t just convert leads — it should bring them in.
+            We build Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO)
+            into your site&apos;s architecture so ChatGPT, Claude, Gemini, and Perplexity recommend you.
           </p>
         </div>
 

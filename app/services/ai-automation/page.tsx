@@ -57,7 +57,7 @@ const serviceSchema = {
     name: "Acumo AI",
     url: "https://www.acumoai.com",
   },
-  areaServed: "US",
+  areaServed: { "@type": "Place", name: "Worldwide" },
   url: "https://www.acumoai.com/services/ai-automation",
   description:
     "Acumo AI builds custom AI automation and AI integrations that connect to a business's existing software and business workflows to reduce manual, repetitive work.",
@@ -189,7 +189,7 @@ export default function AiAutomationPage() {
 
         <div className="relative z-10 mx-auto w-full min-w-0 max-w-[1100px]">
           <p className="mb-8 font-mono text-[10px] uppercase tracking-[0.25em] text-muted">
-            Acumo AI — Custom AI & Automations
+            Acumo AI — Execution Layer · Custom AI &amp; Automations
           </p>
 
           <h1 className="font-display text-[clamp(2.2rem,7vw,5.5rem)] leading-[0.95] text-text-primary font-normal tracking-[-0.02em]">
@@ -211,12 +211,11 @@ export default function AiAutomationPage() {
 
           <p className="mt-6 max-w-3xl rounded-2xl border border-white/10 bg-surface/40 p-6 font-sans text-base leading-[1.7] text-muted sm:text-[17px]">
             <span className="font-bold uppercase tracking-wider text-[#2563FF]">
-              What Acumo AI does:
+              Where this fits in your AI OS:
             </span>{" "}
-            Yes. Acumo AI builds custom AI automation tools that connect to the
-            software you already use, including your CRM, calendar, spreadsheets and
-            internal systems, so repetitive work like data entry, follow-ups and
-            reporting runs on its own.
+            This is the execution layer that connects your CRM, calendar, spreadsheets,
+            email, and internal APIs — turning passive software into a System of Action
+            with retries, audit trails, and human approval queues on code you own.
           </p>
 
           <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -334,20 +333,20 @@ export default function AiAutomationPage() {
           <div className="flex flex-col gap-6">
             <div className="rounded-2xl border border-white/10 bg-surface/40 p-7 sm:p-10">
               <p className="font-sans text-base leading-[1.7] text-text-primary/85 sm:text-lg">
-                <span className="font-bold text-[#2563FF]">Ops-heavy businesses.</span>{" "}
-                Lead admin, handoff, and reporting that previously took a
-                person hours each week. Directional outcome: we replaced the most
-                repetitive, hands-on flow end-to-end, so the measured task that
-                used to consume staff time stopped bottlenecking the team.
+                <span className="font-bold text-[#2563FF]">Policy Viz · Grounded RAG Automation.</span>{" "}
+                We replaced slow manual policy lookups with a vector-indexed retrieval
+                system tied directly to technical documentation — cutting hallucinations
+                and delivering{" "}
+                <strong className="text-text-primary">40% faster resolution</strong>{" "}
+                for Level 1 support teams.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-surface/40 p-7 sm:p-10">
               <p className="font-sans text-base leading-[1.7] text-text-primary/85 sm:text-lg">
-                <span className="font-bold text-[#2563FF]">Overworked internal teams.</span>{" "}
-                Teams that couldn&apos;t afford to stretch any further. Directional
-                outcome: a pipeline that handles incoming requests, logs them into
-                the right system, and flags the edge cases for a human — cutting
-                the manual data entry that used to slow everything down.
+                <span className="font-bold text-[#2563FF]">Chart Visualizer · Conversational Ops Reporting.</span>{" "}
+                Built an agentic reporting pipeline converting natural-language questions
+                into verified data visualizations and automated reports — driving{" "}
+                <strong className="text-text-primary">+240% engagement per session</strong>.
               </p>
             </div>
           </div>

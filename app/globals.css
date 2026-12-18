@@ -203,6 +203,7 @@
     mask-image: linear-gradient(to bottom, #000 0%, rgba(0,0,0,0.25) 55%, transparent 100%);
   }
   /* First section after the hero picks up a subtle blue accent without blurring the boundary */
+  #system-shift.brand-section::before,
   #ai-native.brand-section::before {
     background:
       radial-gradient(ellipse 55% 40% at 50% 0%, rgba(37,99,255,0.22) 0%, rgba(30,58,138,0.1) 50%, transparent 100%),
@@ -210,6 +211,7 @@
       repeating-linear-gradient(90deg, rgba(96,165,250,0.04) 0px, rgba(96,165,250,0.04) 1px, transparent 1px, transparent 6px);
   }
   /* Crisp luminous top hairline separating consecutive sections */
+  #system-shift.brand-section::after,
   #ai-native.brand-section::after,
   .brand-section + .brand-section::after,
   .section-divider::after {

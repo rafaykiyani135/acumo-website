@@ -20,7 +20,7 @@ const projectsData: Record<string, Project> = {
   "1": {
     id: "1",
     title: "Chart Visualizer",
-    industry: "AI_ORCHESTRATION",
+    industry: "AI Data & Analytics",
     image: "https://pub-d6da5f8b739d43b9a79e7602b9a14133.r2.dev/chartvisualizer.jpg",
     desc: "An agentic platform for natural language data analysis. Converts complex conversational prompts into verified data visualizations.",
     outcome: "+240% Engagement per session.",
@@ -29,7 +29,7 @@ const projectsData: Record<string, Project> = {
   "2": {
     id: "2",
     title: "Policy Viz",
-    industry: "ENTERPRISE_DATA",
+    industry: "RAG & Knowledge Systems",
     image: "https://pub-d6da5f8b739d43b9a79e7602b9a14133.r2.dev/policy-viz.jpg",
     desc: "Verified retrieval system for policy management. Eliminates hallucinations by grounding LLM outputs in vector-indexed technical documentation.",
     outcome: "40% faster resolution for Level 1 support.",
@@ -38,7 +38,7 @@ const projectsData: Record<string, Project> = {
   "3": {
     id: "3",
     title: "Andent Suite",
-    industry: "MEDICAL_SYSTEMS",
+    industry: "Healthcare Operations",
     image: "https://pub-d6da5f8b739d43b9a79e7602b9a14133.r2.dev/andent.jpg",
     desc: "High-density portal for dentistry clinic management. Features real-time multi-location synchronization and clinical workflow automation.",
     outcome: "Unified 12+ locations into a single pane of glass.",
@@ -47,7 +47,7 @@ const projectsData: Record<string, Project> = {
   "4": {
     id: "4",
     title: "Murad Sweets",
-    industry: "E-COMMERCE & AUTOMATION",
+    industry: "E-Commerce & Fulfillment",
     image: "/portfolio/murad-sweets/homepage_hero.webp",
     imageClassName: "scale-[1.06]",
     desc: "Full-stack e-commerce platform with custom delivery and pickup features for a Houston-based Bangladeshi sweets business. Engineered with FastAPI Python backend and Next.js frontend, featuring custom box builder, cart management, and real-time admin order fulfillment.",
@@ -66,7 +66,7 @@ const projectsData: Record<string, Project> = {
   "5": {
     id: "5",
     title: "Halo",
-    industry: "VOICE AI & HEALTHCARE",
+    industry: "Voice AI & Healthcare",
     image: "/portfolio/halo-voiceAI/halo-dashboard.webp",
     desc: "Full-stack AI voice receptionist and analytics console for clinics. Answers inbound calls, books into live calendars, and escalates to staff when needed — with a real-time call dashboard, transcripts with extracted booking data, a no-code agent builder, and conversion and cost analytics.",
     outcome: "94% of inbound calls handled without staff intervention.",
@@ -89,7 +89,7 @@ const projectsData: Record<string, Project> = {
   "6": {
     id: "6",
     title: "Rapiwork KL",
-    industry: "HOME_SERVICES",
+    industry: "Home Services & Booking",
     image: "/portfolio/rapiwork/hero.webp",
     desc: "Complete website redesign for a Kuala Lumpur home improvement contractor covering aircond, electrical, plumbing, plaster ceiling and painting. Services, real project work, itemised quotations and WhatsApp-first booking in one site.",
     outcome: "37x more visitors in the first month.",
@@ -141,7 +141,7 @@ export default function CaseLog({ onOpenProject }: CaseLogProps) {
               type="button"
               onClick={() => onOpenProject(project)}
               aria-label={`View ${project.title} case study`}
-              className="group relative h-[290px] sm:h-[310px] w-full cursor-pointer text-left rounded-2xl [perspective:1200px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563FF] focus-visible:ring-offset-4 focus-visible:ring-offset-bg"
+              className="group relative h-[320px] sm:h-[340px] w-full cursor-pointer text-left rounded-2xl [perspective:1200px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563FF] focus-visible:ring-offset-4 focus-visible:ring-offset-bg"
             >
               <div className="relative h-full w-full transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)] group-focus-visible:[transform:rotateY(180deg)] motion-reduce:transition-none">
                 {/* Front side: Image + Title */}
@@ -149,16 +149,22 @@ export default function CaseLog({ onOpenProject }: CaseLogProps) {
                   <div className="relative min-h-0 flex-1 w-full overflow-hidden bg-black">
                     <Image
                       src={project.image}
-                      alt={`${project.title} — ${project.industry.replace('_', ' ')} Case Study`}
+                      alt={`${project.title} — ${project.industry} case study`}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
                       className={`object-cover ${project.imageClassName ?? ""}`}
                     />
                   </div>
                   <div className="shrink-0 border-t border-white/10 bg-black px-5 py-4">
+                    <div className="mb-1 font-mono text-[9.5px] font-bold uppercase tracking-[0.16em] text-brand-light">
+                      {project.industry}
+                    </div>
                     <h3 className="truncate font-sans text-lg sm:text-xl font-semibold tracking-tight text-text-primary">
                       {project.title}
                     </h3>
+                    <p className="mt-1 truncate font-sans text-[12.5px] text-muted">
+                      {project.outcome}
+                    </p>
                   </div>
                 </div>
 

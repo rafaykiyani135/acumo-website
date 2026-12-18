@@ -3,16 +3,15 @@
 import React, { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 
-const ROLES = ["AI Chatbots", "Voice Agents", "AEO Solutions", "Custom Systems"];
+const ROLES = ["Voice Calls", "Booking Flows", "Document Intake", "AI-Native MVPs"];
 
-// Placeholder proof points - swap for real numbers when available.
 const STATS_LEFT = [
-  { value: "24/7", label: "Always-on agents" },
-  { value: "3", label: "Chat, voice, flows" },
+  { value: "94%", label: "Calls handled · Halo" },
+  { value: "37x", label: "Traffic lift · Rapiwork" },
 ];
 const STATS_RIGHT = [
-  { value: "100%", label: "Custom-built" },
-  { value: "<2wk", label: "Typical MVP launch" },
+  { value: "100%", label: "Code you own" },
+  { value: "2–4wk", label: "First module live" },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -412,15 +411,15 @@ export default function Hero() {
 
           <h1
             ref={titleRef}
-            className="mx-auto max-w-[14ch] select-none font-display text-[clamp(42px,8vw,112px)] font-normal leading-[0.98] tracking-[-0.02em] text-text-primary [text-wrap:balance]"
+            className="mx-auto max-w-[15ch] select-none font-display text-[clamp(42px,7.5vw,108px)] font-normal leading-[0.98] tracking-[-0.02em] text-text-primary [text-wrap:balance]"
           >
-            Automate at the Speed of{" "}
-            <em className="font-display italic text-brand-vibrant [text-shadow:0_0_30px_rgba(37,99,255,0.45)]">Growth.</em>
+            One Custom AI{" "}
+            <em className="font-display italic text-brand-vibrant [text-shadow:0_0_30px_rgba(37,99,255,0.45)]">Operating System.</em>
           </h1>
 
           <div ref={fadeRef} className="flex flex-col items-center">
-            <div className="mt-6 min-h-[3.1rem] max-w-xl px-2 font-sans text-[clamp(17px,1.8vw,21px)] font-medium leading-snug text-[#dce6f7] [text-wrap:balance] sm:min-h-[1.6em]">
-              We build{" "}
+            <div className="mt-6 min-h-[3.1rem] max-w-2xl px-2 font-sans text-[clamp(17px,1.8vw,21px)] font-medium leading-snug text-[#dce6f7] [text-wrap:balance] sm:min-h-[1.6em]">
+              Built for{" "}
               <span
                 key={roleIndex}
                 className="animate-role-fade-in inline-block whitespace-nowrap font-display text-[1.2em] font-bold italic text-brand-vibrant [text-shadow:0_0_20px_rgba(37,99,255,0.4)]"
@@ -429,14 +428,15 @@ export default function Hero() {
                 {ROLES[roleIndex]}
               </span>
               <span className="sr-only">
-                AI Chatbots, Voice Agents, AEO Solutions, and Custom Systems
+                Voice Calls, Booking Flows, Document Intake, and AI-Native MVPs
               </span>{" "}
-              that turn conversations into revenue.
+              — on code you own.
             </div>
 
-            <p className="mt-2 max-w-[560px] font-sans text-[clamp(14px,1.3vw,16px)] leading-[1.6] text-[#b6c4dc]">
-              AI-native products - from intelligent agents and RAG systems to full-stack SaaS -
-              engineered for scale, built with obsessive attention to detail.
+            <p className="mt-2 max-w-[590px] font-sans text-[clamp(14px,1.3vw,16px)] leading-[1.65] text-[#b6c4dc]">
+              Stop juggling 10 disconnected tools. We build modular AI systems of action for
+              service-based SMBs and startups — layered onto your existing stack, with your first
+              live module shipping in 2–4 weeks.
             </p>
 
             {/* CTAs - same pill language as the navbar "Start Project" button */}
@@ -449,7 +449,7 @@ export default function Hero() {
                 <span className="accent-gradient absolute inset-0 rounded-full opacity-90" />
                 <span className="relative z-10 flex w-full items-center justify-between gap-4 overflow-hidden rounded-full bg-gradient-to-b from-[#3B74FF] to-brand-vibrant py-1.5 pl-7 pr-1.5 font-sans text-xs font-bold uppercase tracking-wider text-white sm:justify-center">
                   <span className="hero-cta-sheen pointer-events-none absolute inset-y-0 -left-1/3 w-1/3 skew-x-[-20deg] bg-gradient-to-r from-transparent via-white/35 to-transparent" />
-                  Start scoping
+                  Book a System Blueprint
                   <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-sm text-brand-vibrant transition-transform duration-300 group-hover:rotate-45">
                     ↗
                   </span>
@@ -458,10 +458,10 @@ export default function Hero() {
 
               {/* Secondary */}
               <a
-                href="#case-studies"
+                href="#services"
                 className="group inline-flex items-center justify-center gap-2.5 rounded-full border border-white/15 bg-white/[0.04] px-7 py-[15px] font-sans text-xs font-bold uppercase tracking-wider text-text-primary backdrop-blur-md transition-all duration-300 hover:border-brand-light/50 hover:bg-white/[0.08] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-light focus-visible:ring-offset-2 focus-visible:ring-offset-black"
               >
-                See our work
+                Explore the stack
                 <span className="text-sm font-normal text-white/60 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-white">
                   →
                 </span>

@@ -57,7 +57,7 @@ const serviceSchema = {
     name: "Acumo AI",
     url: "https://www.acumoai.com",
   },
-  areaServed: "US",
+  areaServed: { "@type": "Place", name: "Worldwide" },
   url: "https://www.acumoai.com/services/mvp-development",
   description:
     "Acumo AI develops production-ready full-stack MVPs for startups and businesses, building scalable backends, modern front-ends, and custom architecture — from idea to launch typically in 2-8 weeks — using the tech stack best suited to each project.",
@@ -197,7 +197,7 @@ export default function MvpDevelopmentPage() {
 
         <div className="relative z-10 mx-auto w-full min-w-0 max-w-[1100px]">
           <p className="mb-8 font-mono text-[10px] uppercase tracking-[0.25em] text-muted">
-            Acumo AI — Full-Stack MVP Development
+            Acumo AI — Owned Core Layer · Full-Stack MVP Development
           </p>
 
           <h1 className="font-display text-[clamp(2.5rem,8vw,6.5rem)] leading-[0.95] text-text-primary font-normal tracking-[-0.02em]">
@@ -217,12 +217,12 @@ export default function MvpDevelopmentPage() {
 
           <p className="mt-6 max-w-3xl rounded-2xl border border-white/10 bg-surface/40 p-6 font-sans text-base leading-[1.7] text-muted sm:text-[17px]">
             <span className="font-bold uppercase tracking-wider text-[#2563FF]">
-              What Acumo AI does:
+              Where this fits in your AI OS:
             </span>{" "}
-            Acumo AI develops production-ready full-stack MVPs for startups and
-            businesses, building scalable backends, modern front-ends, and custom
-            architecture — from idea to launch typically in 2–8 weeks — using the
-            tech stack best suited to each project.
+            This is the owned core layer for founders and operators launching a real
+            product — scalable Next.js, TypeScript, Python/FastAPI, and PostgreSQL
+            architecture shipped with auth, billing, admin portals, and 100% source
+            code ownership in 2–8 weeks.
           </p>
 
           <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -340,21 +340,19 @@ export default function MvpDevelopmentPage() {
           <div className="flex flex-col gap-6">
             <div className="rounded-2xl border border-white/10 bg-surface/40 p-7 sm:p-10">
               <p className="font-sans text-base leading-[1.7] text-text-primary/85 sm:text-lg">
-                <span className="font-bold text-[#2563FF]">Founders & funded startups.</span>{" "}
-                We take a concept and a napkin architecture and turn them into a
-                live, deployable product — often while the founder is still
-                pitching investors. Directional outcome: multiple teams shipped a
-                first version and got real users in front of it within weeks, not
-                quarters.
+                <span className="font-bold text-[#2563FF]">Murad Sweets · Full-Stack E-Commerce &amp; Fulfillment.</span>{" "}
+                Engineered a custom Next.js + FastAPI + PostgreSQL platform for a Houston
+                business — complete with a custom box builder, real-time admin order
+                fulfillment, and automated pickup and delivery scheduling.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-surface/40 p-7 sm:p-10">
               <p className="font-sans text-base leading-[1.7] text-text-primary/85 sm:text-lg">
-                <span className="font-bold text-[#2563FF]">SMBs & operators.</span>{" "}
-                Established businesses that need a web product or internal tool to
-                replace manual workflows. Directional outcome: manual processes
-                that once took hours were automated end-to-end, and staff got a
-                tool that works with their existing stack.
+                <span className="font-bold text-[#2563FF]">Andent Suite · Multi-Location Operations Portal.</span>{" "}
+                Built a real-time clinic management platform (React, GraphQL, Node.js,
+                PostgreSQL) that{" "}
+                <strong className="text-text-primary">unified 12+ dental locations</strong>{" "}
+                into a single operational pane of glass.
               </p>
             </div>
           </div>
@@ -465,10 +463,16 @@ export default function MvpDevelopmentPage() {
               → Add an AI voice agent &amp; CRM to your launch stack
             </Link>
             <Link
-              href="/articles"
+              href="/services/codebase-cleanup"
               className="transition-colors duration-300 hover:text-text-primary"
             >
-              → Read our articles on building and launching products
+              → Already built a prototype in Cursor or Lovable? Harden it instead of rebuilding
+            </Link>
+            <Link
+              href="/articles/how-much-does-it-cost-to-build-an-mvp-with-ai-2026"
+              className="transition-colors duration-300 hover:text-text-primary"
+            >
+              → How much does it cost to build an MVP with AI in 2026?
             </Link>
             <Link
               href="/#case-studies"

@@ -57,7 +57,7 @@ const serviceSchema = {
     name: "Acumo AI",
     url: "https://www.acumoai.com",
   },
-  areaServed: "US",
+  areaServed: { "@type": "Place", name: "Worldwide" },
   url: "https://www.acumoai.com/services/codebase-cleanup",
   description:
     "Acumo AI hardens and refactors AI-generated and vibe-coded applications built on Cursor, Lovable, Bolt.new, v0, and Replit — fixing security flaws, deconstructing god components, establishing strict types, and optimizing databases in 1–2 week sprints.",
@@ -197,7 +197,7 @@ export default function CodebaseCleanupPage() {
 
         <div className="relative z-10 mx-auto w-full min-w-0 max-w-[1100px]">
           <p className="mb-8 font-mono text-[10px] uppercase tracking-[0.25em] text-muted">
-            Acumo AI — Codebase Hardening &amp; Refactoring
+            Acumo AI — Core Hardening Layer · Codebase Cleanup &amp; Refactoring
           </p>
 
           <h1 className="font-display text-[clamp(2.5rem,8vw,6.5rem)] leading-[0.95] text-text-primary font-normal tracking-[-0.02em]">
@@ -217,7 +217,7 @@ export default function CodebaseCleanupPage() {
 
           <p className="mt-6 max-w-3xl rounded-2xl border border-white/10 bg-surface/40 p-6 font-sans text-base leading-[1.7] text-muted sm:text-[17px]">
             <span className="font-bold uppercase tracking-wider text-[#2563FF]">
-              What Acumo AI does:
+              Where this fits in your AI OS:
             </span>{" "}
             We bridge the gap between rapid AI prototyping and rock-solid production engineering.
             We preserve your working UI and business logic while eliminating god components,

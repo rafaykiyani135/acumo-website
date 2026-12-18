@@ -6,18 +6,18 @@ import { getArticles } from '@/lib/articles';
 
 export const metadata = {
   title: 'Articles & Technical Insights',
-  description: 'Read the latest articles and technical deep dives from Acumo AI on Voice AI, LLM automation, and full-stack AI engineering.',
+  description: 'Technical guides from Acumo AI on building custom AI operating systems — Voice AI, document processing, workflow automation, MVP costs, code ownership, and AEO.',
   alternates: { canonical: '/articles' },
   openGraph: {
     title: 'Articles & Technical Insights | Acumo AI',
-    description: 'Read the latest articles and technical deep dives from Acumo AI on Voice AI, LLM automation, and full-stack AI engineering.',
+    description: 'Technical guides from Acumo AI on building custom AI operating systems — Voice AI, document processing, workflow automation, MVP costs, code ownership, and AEO.',
     type: 'website',
     url: 'https://www.acumoai.com/articles',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Articles & Technical Insights | Acumo AI',
-    description: 'Read the latest articles and technical deep dives from Acumo AI on Voice AI, LLM automation, and full-stack AI engineering.',
+    description: 'Technical guides from Acumo AI on building custom AI operating systems — Voice AI, document processing, workflow automation, MVP costs, code ownership, and AEO.',
   },
 };
 

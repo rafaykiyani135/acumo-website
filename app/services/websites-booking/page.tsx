@@ -57,7 +57,7 @@ const serviceSchema = {
     name: "Acumo AI",
     url: "https://www.acumoai.com",
   },
-  areaServed: "US",
+  areaServed: { "@type": "Place", name: "Worldwide" },
   url: "https://www.acumoai.com/services/websites-booking",
   description:
     "Acumo AI builds custom websites with integrated booking systems, payment gateways, and client portals, designed for fast load times and high conversion.",
@@ -189,7 +189,7 @@ export default function WebsitesBookingPage() {
 
         <div className="relative z-10 mx-auto w-full min-w-0 max-w-[1100px]">
           <p className="mb-8 font-mono text-[10px] uppercase tracking-[0.25em] text-muted">
-            Acumo AI — Websites & Booking Engine
+            Acumo AI — Front Door Layer · Websites &amp; Booking Engine
           </p>
 
           <h1 className="font-display text-[clamp(2.2rem,7vw,5.5rem)] leading-[0.95] text-text-primary font-normal tracking-[-0.02em]">
@@ -211,11 +211,11 @@ export default function WebsitesBookingPage() {
 
           <p className="mt-6 max-w-3xl rounded-2xl border border-white/10 bg-surface/40 p-6 font-sans text-base leading-[1.7] text-muted sm:text-[17px]">
             <span className="font-bold uppercase tracking-wider text-[#2563FF]">
-              What Acumo AI does:
+              Where this fits in your AI OS:
             </span>{" "}
-            Acumo AI builds custom websites with integrated booking systems,
-            payment gateways, and client portals, designed for fast load times and
-            high conversion.
+            This is your fast, conversion-first front door — sub-second Next.js pages
+            with built-in scheduling, deposits, WhatsApp-first quote flows, client
+            portals, and AEO-ready schema wired straight into your CRM and automation stack.
           </p>
 
           <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -333,19 +333,18 @@ export default function WebsitesBookingPage() {
           <div className="flex flex-col gap-6">
             <div className="rounded-2xl border border-white/10 bg-surface/40 p-7 sm:p-10">
               <p className="font-sans text-base leading-[1.7] text-text-primary/85 sm:text-lg">
-                <span className="font-bold text-[#2563FF]">Service & appointment businesses.</span>{" "}
-                A booking-ready site where customers schedule, pay, and get
-                confirmations without a phone call. Directional outcome: a
-                measurable jump in online bookings and fewer drop-offs from
-                manual scheduling workflows.
+                <span className="font-bold text-[#2563FF]">Rapiwork KL · Home Services &amp; WhatsApp-First Booking.</span>{" "}
+                Complete Next.js redesign covering five trades, real project galleries,
+                itemised quotations, and instant WhatsApp booking — driving{" "}
+                <strong className="text-text-primary">37x more visitors in the first month</strong>.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-surface/40 p-7 sm:p-10">
               <p className="font-sans text-base leading-[1.7] text-text-primary/85 sm:text-lg">
-                <span className="font-bold text-[#2563FF]">Service-based businesses & operators.</span>{" "}
-                A portal that gives clients a place to rebook, pay, and see their
-                history. Directional outcome: clients self-serve instead of emailing
-                the team, and the team stops chasing payment and schedule by hand.
+                <span className="font-bold text-[#2563FF]">Murad Sweets · Custom Ordering &amp; Fulfillment.</span>{" "}
+                Built a fast storefront with a custom box builder, online checkout, and
+                automated pickup/delivery scheduling — giving customers self-service and
+                the team one unified order console.
               </p>
             </div>
           </div>

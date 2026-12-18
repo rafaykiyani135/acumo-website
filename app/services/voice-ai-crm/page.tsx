@@ -57,7 +57,7 @@ const serviceSchema = {
     name: "Acumo AI",
     url: "https://www.acumoai.com",
   },
-  areaServed: "US",
+  areaServed: { "@type": "Place", name: "Worldwide" },
   url: "https://www.acumoai.com/services/voice-ai-crm",
   description:
     "Custom AI voice agents that answer calls, qualify leads, and book appointments into CRMs like HubSpot, GoHighLevel, and Salesforce, for businesses that can't afford to miss inbound calls.",
@@ -189,7 +189,7 @@ export default function VoiceAiCrmPage() {
 
         <div className="relative z-10 mx-auto w-full min-w-0 max-w-[1100px]">
           <p className="mb-8 font-mono text-[10px] uppercase tracking-[0.25em] text-muted">
-            Acumo AI — Voice AI & CRM Systems
+            Acumo AI — Capture Layer · Voice AI &amp; CRM Systems
           </p>
 
           <h1 className="font-display text-[clamp(2.2rem,7vw,5.5rem)] leading-[0.95] text-text-primary font-normal tracking-[-0.02em]">
@@ -210,12 +210,11 @@ export default function VoiceAiCrmPage() {
 
           <p className="mt-6 max-w-3xl rounded-2xl border border-white/10 bg-surface/40 p-6 font-sans text-base leading-[1.7] text-muted sm:text-[17px]">
             <span className="font-bold uppercase tracking-wider text-[#2563FF]">
-              What Acumo AI does:
+              Where this fits in your AI OS:
             </span>{" "}
-            Acumo AI designs and integrates custom AI voice agents that answer
-            calls, qualify leads, and book appointments automatically into CRMs
-            like HubSpot, GoHighLevel, and Salesforce, for businesses that
-            can&apos;t afford to miss inbound calls.
+            This is the 24/7 capture layer sitting in front of your phone lines, calendar,
+            and CRM — answering inbound calls, running outbound follow-ups, extracting
+            booking data, and syncing cleanly with HubSpot, GoHighLevel, or Salesforce.
           </p>
 
           <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -333,21 +332,19 @@ export default function VoiceAiCrmPage() {
           <div className="flex flex-col gap-6">
             <div className="rounded-2xl border border-white/10 bg-surface/40 p-7 sm:p-10">
               <p className="font-sans text-base leading-[1.7] text-text-primary/85 sm:text-lg">
-                <span className="font-bold text-[#2563FF]">Service & appointment businesses.</span>{" "}
-                A voice receptionist that answers after-hours inbound calls, books
-                clients straight into the calendar, and sends confirmations.
-                Directional outcome: noticeably fewer missed calls within the
-                first month and a steady drip of bookings that used to be picked up
-                by competitors.
+                <span className="font-bold text-[#2563FF]">Halo Voice AI · Healthcare Receptionist &amp; Console.</span>{" "}
+                We engineered a full-stack voice receptionist (Python, FastAPI, LangGraph,
+                Twilio/VAPI) with live transcripts, calendar booking, cost analytics, and
+                staff escalation — handling{" "}
+                <strong className="text-text-primary">94% of inbound calls without staff intervention</strong>.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-surface/40 p-7 sm:p-10">
               <p className="font-sans text-base leading-[1.7] text-text-primary/85 sm:text-lg">
-                <span className="font-bold text-[#2563FF]">Sales teams & agencies.</span>{" "}
-                Outbound qualification calls run 24/7, with every conversation
-                logged and scored straight into the CRM for the human team to pick
-                up. Directional outcome: a consistent stream of qualified leads
-                entered automatically, with clear escalation for the hot ones.
+                <span className="font-bold text-[#2563FF]">Sales Teams &amp; High-Ticket Service Operators.</span>{" "}
+                Outbound qualification calls, instant after-hours coverage, and SMS email
+                verification run continuously — every call scored, logged into your CRM,
+                and escalated to a human the moment a high-intent lead is ready to close.
               </p>
             </div>
           </div>

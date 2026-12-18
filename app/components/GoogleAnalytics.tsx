@@ -1,4 +1,5 @@
 import Script from "next/script";
+import AnalyticsEvents from "./AnalyticsEvents";
 
 const GA_MEASUREMENT_ID = "G-KTSTWXZE1C";
 
@@ -17,6 +18,7 @@ export default function GoogleAnalytics() {
           gtag('config', '${GA_MEASUREMENT_ID}');
         `}
       </Script>
+      <AnalyticsEvents />
     </>
   );
 }

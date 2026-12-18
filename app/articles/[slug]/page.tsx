@@ -181,9 +181,90 @@ export default async function ArticlePage({
 
   // Extract headings for the Section Index
   const allArticles = getArticles();
+  const STOP_WORDS = new Set([
+    'how', 'what', 'why', 'your', 'with', 'that', 'this', 'from', 'into', 'when',
+    'does', 'need', 'needs', 'more', 'about', 'than', 'them', 'they', 'their',
+    'will', 'just', 'like', 'real', 'work', 'works', 'make', 'business', 'businesses',
+    '2026', 'guide', 'dont', 'doesnt', 'isnt', 'really', 'free', 'actually',
+  ]);
+  const tokenize = (a: typeof article) => {
+    const raw = `${a.title} ${(a.keywords || []).join(' ')} ${a.slug}`.toLowerCase();
+    return new Set(
+      raw.split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP_WORDS.has(w))
+    );
+  };
+  const currentTokens = tokenize(article);
   const relatedArticles = allArticles
     .filter((a) => a.slug !== article.slug)
-    .slice(0, 3);
+    .map((candidate) => {
+      const candTokens = tokenize(candidate);
+      let score = 0;
+      candTokens.forEach((tok) => {
+        if (currentTokens.has(tok)) score += 1;
+      });
+      return { candidate, score };
+    })
+    .sort((a, b) => b.score - a.score || new Date(b.candidate.date).getTime() - new Date(a.candidate.date).getTime())
+    .slice(0, 3)
+    .map((entry) => entry.candidate);
+
+  // Pick the best matching AI OS module CTA based on article topic
+  const topicText = `${article.title} ${article.slug} ${(article.keywords || []).join(' ')}`.toLowerCase();
+  const recommendedService = (() => {
+    if (/voice|call|stt|tts|telephony|receptionist|missed-calls|email-capture/.test(topicText)) {
+      return {
+        layer: 'Capture Layer · 2–4 Weeks',
+        title: 'Voice AI & CRM Systems',
+        desc: 'Want a custom AI voice agent that answers every call, qualifies leads, and books straight into HubSpot, GoHighLevel, or Salesforce?',
+        href: '/services/voice-ai-crm',
+        cta: 'Explore Voice AI & CRM',
+        secondaryHref: '/services/websites-booking',
+        secondaryLabel: 'Pair with a booking website',
+      };
+    }
+    if (/document|pdf|invoice|purchase-order|ocr|eu-ai-act/.test(topicText)) {
+      return {
+        layer: 'Intake & Memory Layer · 2–4 Weeks',
+        title: 'AI Document Processing',
+        desc: 'Stop re-keying quotes, invoices, and purchase orders. We extract, validate, and push structured data directly into your ERP, CRM, or accounting stack.',
+        href: '/services/ai-document-processing',
+        cta: 'Explore AI Document Processing',
+        secondaryHref: '/services/ai-automation',
+        secondaryLabel: 'See workflow automations',
+      };
+    }
+    if (/booking|quote-form|estimator|appointment|aeo|chatgpt.*local|perplexity/.test(topicText)) {
+      return {
+        layer: 'Front Door Layer · 2–4 Weeks',
+        title: 'Websites & Booking Engine',
+        desc: 'Replace slow quote forms with a sub-second Next.js site built with embedded booking, deposits, instant quoting, and AEO-ready schema.',
+        href: '/services/websites-booking',
+        cta: 'Explore Websites & Booking',
+        secondaryHref: '/services/voice-ai-crm',
+        secondaryLabel: 'Add 24/7 Voice AI',
+      };
+    }
+    if (/mvp|opal|code-ownership|all-in-one|real-estate-platform|shutdown|vibe|cursor|lovable|bolt/.test(topicText)) {
+      return {
+        layer: 'Owned Core Layer · 1–8 Weeks',
+        title: 'Full-Stack MVPs & Codebase Hardening',
+        desc: 'Build a production-ready AI-native product you own 100% — or audit and harden an existing Cursor, Lovable, Bolt.new, or v0 prototype in 1–2 weeks.',
+        href: '/services/mvp-development',
+        cta: 'Explore Full-Stack MVP Build',
+        secondaryHref: '/services/codebase-cleanup',
+        secondaryLabel: 'Harden a vibe-coded app',
+      };
+    }
+    return {
+      layer: 'Execution Layer · 1–4 Weeks',
+      title: 'Custom AI & Automations',
+      desc: 'Turn disconnected tools and manual follow-ups into one code-owned AI operating layer — with audit trails, retries, and human approval queues.',
+      href: '/services/ai-automation',
+      cta: 'Explore Custom AI & Automations',
+      secondaryHref: '/services',
+      secondaryLabel: 'See all 6 AI OS modules',
+    };
+  })();
 
   const headings: { id: string; title: string; level: number }[] = [];
   const contentLines = article.content.split('\n');
@@ -282,6 +363,38 @@ export default async function ArticlePage({
               {article.content}
             </ReactMarkdown>
           </div>
+          {/* Matched AI OS Module CTA */}
+          <aside className="mt-14 rounded-2xl border border-brand-vibrant/30 bg-brand-vibrant/[0.06] p-7 sm:p-8">
+            <p className="mb-2 font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-brand-light">
+              Part of Your Custom AI Operating System · {recommendedService.layer}
+            </p>
+            <h2 className="font-display text-2xl font-normal tracking-[-0.02em] text-white sm:text-3xl">
+              {recommendedService.title}
+            </h2>
+            <p className="mt-3 max-w-2xl font-sans text-[15px] leading-relaxed text-white/75">
+              {recommendedService.desc}
+            </p>
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              <Link
+                href={recommendedService.href}
+                className="inline-flex items-center gap-2 rounded-full bg-brand-vibrant px-6 py-3 font-sans text-xs font-bold uppercase tracking-wider text-white shadow-[0_0_25px_rgba(37,99,255,0.4)] transition-all hover:bg-[#3B74FF]"
+              >
+                {recommendedService.cta} <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+              <Link
+                href={recommendedService.secondaryHref}
+                className="font-mono text-xs font-bold uppercase tracking-wider text-brand-light hover:text-white transition-colors"
+              >
+                {recommendedService.secondaryLabel} →
+              </Link>
+              <Link
+                href="/#inquiry"
+                className="font-mono text-xs font-bold uppercase tracking-wider text-white/70 hover:text-white transition-colors"
+              >
+                Book a System Blueprint →
+              </Link>
+            </div>
+          </aside>
         </article>
 
         {/* Section Index Sidebar */}

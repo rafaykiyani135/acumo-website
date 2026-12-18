@@ -46,14 +46,15 @@ export default function InquiryForm() {
           <div className="lg:w-5/12 flex flex-col justify-between min-w-0">
             <div className="min-w-0">
               <h2 className="text-text-primary font-display text-[clamp(2.5rem,11vw,7.5rem)] leading-[0.95] mb-10 select-none break-words font-normal tracking-[-0.02em]">
-                Start a <br />
+                Book your <br />
                 <span className="italic font-display text-brand-vibrant accent-glow block mt-3">
-                  project.
+                  blueprint.
                 </span>
               </h2>
 
               <p className="text-muted max-w-sm text-[15px] leading-[1.6] font-medium font-sans">
-                Book a free 30-minute scoping call. We&apos;ll discuss your technical challenges and map out the right architecture for your project.
+                Book a free 30-minute System Blueprint call. We&apos;ll map your current tools,
+                spot your highest-ROI bottleneck, and outline the first AI OS module you should ship.
               </p>
             </div>
 

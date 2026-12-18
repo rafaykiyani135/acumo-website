@@ -5,39 +5,44 @@ import { ChevronDown } from "lucide-react";
 
 const faqs = [
   {
-    question: "What industries does Acumo AI work with?",
+    question: "What does a custom AI Operating System actually mean for my business?",
     answer:
-      "We're industry-agnostic. We've built AI-native systems across healthcare, real estate, finance, legal, e-commerce, and more. If your business needs intelligent software that scales, we can engineer it — regardless of vertical.",
+      "Instead of buying 10 disconnected SaaS apps or brittle Zapier scripts, you get one modular operational layer built on top of your existing tools. It connects your calls, booking website, incoming documents, CRM, and internal workflows — with shared context, approval queues, and source code you own.",
   },
   {
-    question: "What's the difference between AEO and traditional SEO?",
+    question: "Do we have to replace our CRM, calendar, or current tools?",
     answer:
-      "Traditional SEO optimizes for search engine result pages — rankings, backlinks, and keywords. Answer Engine Optimization (AEO) optimizes for generative AI engines like ChatGPT, Claude, Gemini, and Perplexity. Instead of competing for page-one rankings buried under ads, AEO ensures your business is cited directly as the trusted answer when prospects ask AI for recommendations.",
+      "No. Zero rip-and-replace. We integrate directly with the stack you already run — HubSpot, GoHighLevel, Salesforce, Google Calendar, Stripe, ERPs, spreadsheets, and private APIs — so your team keeps working in familiar tools while manual busywork disappears.",
   },
   {
-    question: "What does the engagement process look like?",
+    question: "Can we start with just one module instead of a huge build?",
     answer:
-      "It starts with a scoping inquiry where we understand your goals and constraints. From there, we deliver a technical proposal outlining architecture, timeline, and deliverables. Once approved, we move into a focused 2–4 week build cycle with regular checkpoints, then launch and hand off with full documentation.",
+      "Yes — that's how most clients start. We map your stack on a free System Blueprint call, then ship the single highest-ROI layer first (like a Voice AI agent, document pipeline, booking website, or codebase cleanup sprint). Once it pays for itself, we add the next modules onto the same architecture.",
   },
   {
-    question: "How long does a typical project take?",
+    question: "Who owns the code, data, and workflows?",
     answer:
-      "Most projects are delivered within 2–4 weeks. Complex multi-system builds or enterprise integrations may extend beyond that, but we scope everything upfront so there are no surprises.",
+      "You do — 100%. Everything deploys under your own cloud accounts with full Git repository access, documentation, and zero proprietary platform lock-in. If a third-party prompt tool shuts down or you hire an in-house team later, your system keeps running.",
   },
   {
-    question: "Do you offer ongoing support after launch?",
+    question: "How long does a typical build take?",
     answer:
-      "Yes. We offer post-launch support packages that cover maintenance, monitoring, iterative improvements, and scaling as your product grows. You're not left on your own after delivery.",
+      "Codebase cleanup & hardening sprints take 1–2 weeks. Most SMB AI modules — Voice AI agents, booking websites, document processing, and workflow automations — launch in 2–4 weeks. Full-stack 0-to-1 MVPs are scoped at 2–8 weeks depending on feature complexity.",
   },
   {
-    question: "Can you integrate with our existing tools and tech stack?",
+    question: "Who do you build for?",
     answer:
-      "Absolutely. We regularly integrate with CRMs, scheduling tools, payment systems, and existing APIs. Our systems are built to plug into your current infrastructure, not replace it.",
+      "We work along two focused tracks: service-based SMBs (clinics, contractors, event rentals, real estate teams, and local operators) that need inbound calls, bookings, and document ops automated; and founders/startups building 0-to-1 AI-native MVPs or hardening Cursor, Lovable, Bolt.new, or v0 prototypes for production.",
   },
   {
-    question: "Do you white-label your work?",
+    question: "What's the difference between AEO/GEO and traditional SEO?",
     answer:
-      "Yes — everything ships under your brand. We build behind the scenes so your product looks and feels entirely yours, from the interface to the deployment.",
+      "Traditional SEO optimizes for blue-link rankings on Google. Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) structure your content, schema markup, and entity signals so AI engines like ChatGPT, Claude, Gemini, and Perplexity cite and recommend your business directly.",
+  },
+  {
+    question: "How do you keep AI agents from making mistakes with customers or data?",
+    answer:
+      "Every system ships with human-in-the-loop guardrails: confidence thresholds, escalation rules to live staff, approval queues for high-stakes actions, and audit logs. You decide what runs autonomously and what requires a one-click approval.",
   },
 ];
 

@@ -1,17 +1,23 @@
 # Acumo AI
 
-> Acumo AI is a technical engineering agency building AI-native web products for growth-stage businesses and enterprises — including low-latency Voice AI agents, custom AI chatbots, full-stack SaaS MVPs, and Answer Engine Optimization (AEO). Acumo AI specializes in Next.js architecture, real-time voice pipelines, and technical schema optimization for AI search platforms like ChatGPT, Claude, Gemini, and Perplexity.
+> Acumo AI engineers custom, code-owned AI operating systems for service-based SMBs and founders/startups. Instead of selling isolated chatbots or fragile no-code scripts, Acumo AI builds modular operational layers on top of a business's existing tools — spanning Voice AI agents, booking websites, AI document processing, workflow automation, full-stack MVPs, vibe-coded codebase hardening, and Answer Engine Optimization (AEO).
 
-Acumo AI designs and ships production-grade AI systems rather than templated websites or off-the-shelf widgets. Engagements typically start with a scoped technical proposal and move directly into custom engineering.
+Acumo AI delivers incrementally with zero rip-and-replace: engagements start with a System Blueprint, ship the first high-ROI production module in 2–4 weeks (with larger MVPs scoped at 2–8 weeks and codebase cleanup sprints in 1–2 weeks), and hand over 100% source code ownership with human-in-the-loop guardrails.
 
-## Services
+## Who Acumo AI Serves
 
-- [Voice AI & CRM Systems](https://www.acumoai.com/services/voice-ai-crm): Custom voice agents engineered for inbound/outbound calls with real-time lead qualification, 24/7 calendar booking, and CRM integration (HubSpot, GoHighLevel, Salesforce).
-- [Full-Stack MVP Build](https://www.acumoai.com/services/mvp-development): Rapid 0-to-1 web/mobile application builds with scalable backends, modern tech stacks (Next.js, FastAPI, PostgreSQL), and AI integrations.
-- [Websites & Booking Engine](https://www.acumoai.com/services/websites-booking): Ultra-fast custom websites with embedded scheduling, payment gateways, and automated client portals built for conversion.
-- [Custom AI & Automations](https://www.acumoai.com/services/ai-automation): Custom LLM pipelines, RAG implementations, WhatsApp/SMS bots, and automated business operations.
-- [AI Document Processing](https://www.acumoai.com/services/ai-document-processing): Custom AI document processing and data entry automation that extracts data from invoices, purchase orders, quotes and emails and pushes it into ERP, CRM and accounting systems.
-- [Codebase Cleanup & Hardening](https://www.acumoai.com/services/codebase-cleanup): Audits, refactors, and hardens AI-generated and vibe-coded applications built in Cursor, Lovable, Bolt.new, or v0 into secure, scalable production software in 1–2 weeks.
+- **Service-Based SMBs**: Businesses that rely on inbound calls, appointments, quotes, PDFs, and CRM follow-ups (clinics, home services, event rentals, real estate teams, consultancies, local operators).
+- **Founders & Startups**: Teams building 0-to-1 AI-native MVPs or hardening Cursor, Lovable, Bolt.new, v0, and Replit prototypes into secure, investor-grade production software.
+
+## Modular AI Operating System Layers (Services)
+
+- [Voice AI & CRM Systems](https://www.acumoai.com/services/voice-ai-crm): Capture & Revenue Layer — custom inbound/outbound voice agents that answer every call, qualify leads, book appointments, and sync with HubSpot, GoHighLevel, and Salesforce 24/7.
+- [Websites & Booking Engine](https://www.acumoai.com/services/websites-booking): Front Door Layer — fast Next.js websites with embedded scheduling, payment gateways, WhatsApp-first quote flows, and client portals built for conversion.
+- [AI Document Processing](https://www.acumoai.com/services/ai-document-processing): Intake & Memory Layer — custom extraction pipelines that pull structured data from quotes, purchase orders, invoices, and emails into ERP, CRM, and accounting systems with human review for edge cases.
+- [Custom AI & Automations](https://www.acumoai.com/services/ai-automation): Execution Layer — custom LLM pipelines, RAG knowledge systems, WhatsApp/SMS bots, and multi-step business workflow automation with audit trails and approval queues.
+- [Full-Stack MVP Build](https://www.acumoai.com/services/mvp-development): Owned Core Layer — production-ready 0-to-1 web and mobile applications (Next.js, React, TypeScript, FastAPI, PostgreSQL) with auth, payments, and full code ownership in 2–8 weeks.
+- [Codebase Cleanup & Hardening](https://www.acumoai.com/services/codebase-cleanup): Owned Core Hardening Layer — audits, refactors, and secures AI-generated/vibe-coded apps (Cursor, Lovable, Bolt.new, v0, Replit) with RLS lockdown, modular refactoring, strict TypeScript, and tests in 1–2 weeks.
+- [Answer Engine Optimization (AEO)](https://www.acumoai.com/#ai-native): Discovery Layer — technical structure, schema markup, and content optimization so ChatGPT, Claude, Gemini, and Perplexity cite the business directly.
 
 ## Articles & Technical Insights
 - [How Much Does It Cost to Build an MVP With AI in 2026?](https://www.acumoai.com/articles/how-much-does-it-cost-to-build-an-mvp-with-ai-2026): A professionally built MVP costs $10,000 to $150,000 in 2026, and what most founders mean is $15,000 to $65,000. Frontier AI models just got much cheaper, so the model is now the smallest line in the budget. The build is the cost.
@@ -30,7 +36,7 @@ Acumo AI designs and ships production-grade AI systems rather than templated web
 - [How Rental Businesses Can Get Recommended by ChatGPT, Claude, and Perplexity](https://www.acumoai.com/articles/how-rental-businesses-can-get-recommended-by-chatgpt-claude-and-perplexity-for-local-inquiries): Answer engine optimization (AEO) strategies that make rental companies discoverable and recommendable in AI search.
 - [The Death of the 'Request a Quote' Form](https://www.acumoai.com/articles/the-death-of-the-request-a-quote-form-how-ai-powered-instant-estimators-3x-event-rental-bookings): How AI-powered instant estimators replace slow quote forms and 3x event rental bookings.
 - [Why Event Rental Companies Lose 35% of Revenue to Missed Calls](https://www.acumoai.com/articles/why-event-rental-companies-lose-35percent-of-revenue-to-missed-calls): How voice AI recovers revenue lost to missed calls and books rental events automatically, 24/7.
-- [Your Business Has the Information. Why Are Your Employees Still Entering It?](https://www.acumoai.com/articles/how-ai-turns-documents-emails-and-customer-requests-into-business-actions): How AI turns unstructured documents, emails, and requests into automated business actions.
+- [How AI Turns Emails, PDFs & Quotes Into Automated Actions](https://www.acumoai.com/articles/how-ai-turns-documents-emails-and-customer-requests-into-business-actions): How AI turns unstructured documents, emails, and requests into automated business actions.
 - [Open-Weight AI Models vs Proprietary LLMs](https://www.acumoai.com/articles/open-weight-ai-models-vs-proprietary-llms-how-to-get-better-ai-development-economics-in-2026): How to get better AI development economics, performance, and control in 2026.
 - [What Happens When Your Business Doesn't Reply Fast Enough?](https://www.acumoai.com/articles/what-happens-when-your-business-doesnt-reply-fast-enough): How AI WhatsApp Assistants capture instant leads for appointment-based service businesses.
 - [Voice AI Latency & Infrastructure Region Fix](https://www.acumoai.com/articles/your-voice-ai-isnt-slow-because-of-the-model-its-slow-because-of-where-you-deployed-it): Technical analysis of reducing voice agent response delays by aligning deployment regions.
@@ -41,15 +47,16 @@ Acumo AI designs and ships production-grade AI systems rather than templated web
 
 ## Case Studies
 
-- [Halo Voice AI](https://www.acumoai.com/#case-studies): Full-stack AI voice receptionist and analytics console for healthcare clinics handling 94% of inbound calls autonomously. Stack: Python, FastAPI, LangGraph, React, Postgres, Twilio/VAPI.
-- [Murad Sweets](https://www.acumoai.com/#case-studies): Full-stack e-commerce platform with custom box builder and automated pickup/delivery fulfillment. Stack: Next.js, FastAPI, Python, TypeScript, PostgreSQL.
-- [Chart Visualizer](https://www.acumoai.com/#case-studies): Agentic natural language data analysis platform converting conversational prompts into charts. Stack: Python, FastAPI, React, Docker, GPT-4o.
-- [Policy Viz](https://www.acumoai.com/#case-studies): Grounded policy retrieval system with zero hallucinations. Stack: LangChain, Pinecone, Next.js, TypeScript.
-- [Andent Suite](https://www.acumoai.com/#case-studies): Practice management portal for dental clinics with real-time multi-location sync. Stack: React, GraphQL, Node.js, PostgreSQL.
+- [Halo Voice AI](https://www.acumoai.com/#case-studies): Full-stack AI voice receptionist and analytics console for healthcare clinics handling 94% of inbound calls without staff intervention. Stack: Python, FastAPI, LangGraph, React, Postgres, Twilio/VAPI.
+- [Rapiwork KL](https://www.acumoai.com/#case-studies): Complete Next.js website redesign and WhatsApp-first quote/booking flow for a Kuala Lumpur home improvement contractor, driving 37x more visitors in the first month. Stack: Next.js, TypeScript, Tailwind CSS.
+- [Murad Sweets](https://www.acumoai.com/#case-studies): Full-stack e-commerce platform with custom box builder and automated pickup/delivery fulfillment for a Houston-based business. Stack: Next.js, FastAPI, Python, TypeScript, PostgreSQL.
+- [Policy Viz](https://www.acumoai.com/#case-studies): Grounded policy retrieval system eliminating hallucinations, achieving 40% faster resolution for Level 1 support. Stack: LangChain, Pinecone, Next.js, TypeScript.
+- [Chart Visualizer](https://www.acumoai.com/#case-studies): Agentic natural language data analysis platform converting conversational prompts into verified visualizations (+240% engagement per session). Stack: Python, FastAPI, React, Docker, GPT-4o.
+- [Andent Suite](https://www.acumoai.com/#case-studies): Practice management portal for dental clinics unifying 12+ locations with real-time synchronization. Stack: React, GraphQL, Node.js, PostgreSQL.
 
 ## Contact & Engagement
 
-- [Start a project](https://www.acumoai.com/#inquiry): Submit project scope and constraints; qualified inquiries receive response within 12 hours.
+- [Book a System Blueprint](https://www.acumoai.com/#inquiry): Free 30-minute scoping call to map your current stack, bottlenecks, and first AI OS module.
 - Email: hello@acumoai.com
 - [Instagram](https://www.instagram.com/acumo.ai/)
 
