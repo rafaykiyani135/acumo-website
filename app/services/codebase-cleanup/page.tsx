@@ -515,10 +515,16 @@ export default function CodebaseCleanupPage() {
               → Integrate an AI voice agent &amp; automated CRM into your product
             </Link>
             <Link
-              href="/articles"
+              href="/articles/vibe-code-security-checklist-cursor-lovable-bolt"
               className="transition-colors duration-300 hover:text-text-primary"
             >
-              → Read our technical engineering deep-dives and automation guides
+              → 7 security holes in Lovable, Bolt &amp; Cursor apps (pre-launch checklist)
+            </Link>
+            <Link
+              href="/articles/refactor-vs-rebuild-ai-generated-codebase"
+              className="transition-colors duration-300 hover:text-text-primary"
+            >
+              → Refactor vs. rebuild a vibe-coded app: real cost guide
             </Link>
             <Link
               href="/#case-studies"

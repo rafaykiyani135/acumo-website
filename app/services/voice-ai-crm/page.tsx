@@ -479,6 +479,12 @@ export default function VoiceAiCrmPage() {
               → Automate the rest with custom AI workflows
             </Link>
             <Link
+              href="/articles/integrate-ai-voice-agent-crm-lead-scoring"
+              className="transition-colors duration-300 hover:text-text-primary"
+            >
+              → How to integrate Voice AI with your CRM for lead scoring
+            </Link>
+            <Link
               href="/#case-studies"
               className="transition-colors duration-300 hover:text-text-primary"
             >
